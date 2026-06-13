@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "463068961021",
+    "project_id": "mytherapist-f4ecc",
+    "storage_bucket": "mytherapist-f4ecc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463068961021:android:91e105bc4939c879018694",
+        "android_client_info": {
+          "package_name": "com.mytherapist.mytherapist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkQILtOKRUt0jCN9YnBweVY2DeNmsCHVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,110 @@
+MyTherapist
+
+requirement
+strip payment gateway
+
+features
+video call 
+voice call
+chat
+
+MyTherapist
+
+i have create my dart / flutter app my therapist for iOS and android in android studio with java,
+So here is my app nearly completed with all the pages and app name MyTherapist
+
+lib/
+│
+├── main.dart					# Entry point
+├── routes.dart
+├── firebase_options.dart		#Database
+│
+├── features/
+│   ├── splash/
+│   │   └── splash_screen.dart
+│   │
+│   ├── auth/
+│   │   ├── login_screen.dart
+│   │   ├── signup_screen.dart
+│   │   ├── forgot_password_screen.dart
+│   │   ├── verify_email_screen.dart
+│   │   └── profile_setup_screen.dart
+│   │   └── therapist_profile_setup_screen
+│   │   └── welcome_screen.dart 
+│   │
+│   ├── home/
+│   │   ├── home_screen.dart
+│   │   ├── therapist_list_screen.dart
+│   │   ├── therapist_detail_screen.dart
+│   │   └── allspecs_screen.dart
+│   │
+│   ├── booking/
+│   │   ├── booking_screen.dart
+│   │   ├── booking_confirmation_screen.dart
+│   │   ├── booking_history_screen.dart
+│   │   └── reschedule_booking_screen.dart
+│   │
+│   ├── chat/
+│   │   ├── chat_list_screen.dart
+│   │   ├── chat_detail_screen.dart
+│   │   └── video_call_screen.dart
+│   │   ├── voice_call_screen.dart
+│   │   ├── incoming_call_screen.dart
+│   │
+│   ├── profile/
+│   │   ├── user_profile_screen.dart
+│   │   ├── edit_profile_screen.dart
+│   │   ├── payment_methods_screen.dart
+│   │   └── settings_screen.dart
+│   │
+│   └── therapists/
+│       ├── my_clients_screen.dart
+│       ├── schedule_management_screen.dart
+│       ├── earnings_screen.dart
+│       └── therapist_profile_edit_screen.dart
+│
+├── widgets/
+│
+├── services/
+│   ├── app_prefs.dart
+│   ├── fecm_token_service.dart
+│   ├── incoming_call_service.dart
+│   ├── locale_controller.dart
+│   ├── theme_controller.dart
+│
+├── models/	
+│   ├── user_model.dart
+│   ├── booking_model.dart
+│   ├── call_model.dart
+│   ├── chat_model.dart
+│   ├── schedule_model.dart
+│   ├── schedule_day_model.dart
+│   ├── therapist_model.dart
+│   ├── booking_model.dart
+│   ├── review_model.dart
+│
+├── repositories/      				
+│   ├── user_repository.dart          
+│   ├── therapist_repository.dart
+│   ├── call_repository.dart 
+│   ├── chat_repository.dart     
+│   ├── review_repository.dart        
+│   ├── booking_repository.dart
+│
+├── l10n/
+│    ├── app_localizations_en.dart
+│    ├── app_localizations_en.arb
+│    ├── app_localizations_ur.dart
+│    ├── app_localizations_ur.arb
+│    ├── app_localizations_ar.dart
+│    ├── app_localizations_ar.arb
+│    ├── app_localizations_es.dart
+│    ├── app_localizations_es.arb
+│    ├── app_localizations_fr.dart
+│    ├── app_localizations_fr.arb
+│    ├── app_localizations_de.dart
+│    ├── app_localizations_de.arb
+│    ├── app_localizations.dart
+│    ├── l10n_ext.dart
+│
+└── utils/

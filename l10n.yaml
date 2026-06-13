@@ -1,0 +1,13 @@
+# l10n.yaml
+arb-dir: lib/l10n
+template-arb-file: app_localizations_en.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+synthetic-package: false     # IMPORTANT: disable synthetic package
+preferred-supported-locales:
+  - en
+  - ur
+  - ar
+  - es
+  - fr
+  - de
